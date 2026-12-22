@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#1a1714" />
+    <link rel="icon" type="image/png" href="/assets/spoolkid.png" />
+    <title>SpoolKid location tag</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #1a1714;
+        color: #f2eeea;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+      main { max-width: 26rem; padding: 2rem 1.5rem; text-align: center; }
+      img { width: 96px; height: 96px; border-radius: 22px; }
+      h1 { font-size: 1.6rem; line-height: 1.25; margin: 1.25rem 0 0.5rem; }
+      p { color: #b9b0a8; margin: 0 0 1.25rem; }
+      a { color: #e8913a; }
+      a.button {
+        display: block;
+        margin: 0.75rem 0;
+        padding: 0.85rem 1.25rem;
+        border: 1px solid #e8913a;
+        border-radius: 12px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      a.primary { background: #e8913a; color: #1a1714; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/assets/spoolkid.png" alt="" />
+      <h1>This is a SpoolKid location tag</h1>
+      <p>It marks a place where filament spools are stored. SpoolKid, an iPhone app for 3D printing filament, reads it to record which spools are kept here.</p>
+      <a class="button primary" href="spoolkid://scan/assign-location">Open SpoolKid</a>
+      <a class="button" href="https://testflight.apple.com/join/Y4BmejQk">Get SpoolKid on TestFlight</a>
+      <p><a href="/">About SpoolKid</a></p>
+    </main>
+  </body>
+</html>

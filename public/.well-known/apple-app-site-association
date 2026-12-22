@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["YT859UXZ4Q.com.spoolkid.SpoolKid"],
+        "components": [{ "/": "/l" }, { "/": "/l/" }]
+      }
+    ]
+  }
+}
